@@ -1,5 +1,8 @@
 Introduction: introduce the research question and give a brief overview of your methodology and findings
 
+Our group found the relationship between minimum wage and unemployment rate very interesting, and we thought it would be worthwhile to filter this relationship by state. We wanted to test if unemployment and minimum wage had a positive relationship, meaning that an increase in minimum wage would result in a decrease in unemployment. This is better tested by regressing the change in unemployment by the change in minimum wage.
+
+
 
 Data: describe where your data are sourced from, what the main variables of interest are, and do some preliminary data analysis (e.g. plotting) as appropriate
 
