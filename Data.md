@@ -2,4 +2,5 @@ Our data has come from multiple sources. Our minimum wage data came from Kaggle.
 
 We also consulted some prior analyses of our question or of similar questions, like “Effects of the Minimum Wage on Employment Dynamics” by Jonathan Meer and Jeremy West and “Using Federal Minimum Wages to Identify the Impact of Minimum Wages on Employment and Earnings across the U.S. States” by Yusuf Soner Baskaya and Yona Rubinstein. These helped us formulate the hypothesis that unemployment and minimum wage are positively related. Both papers discuss and support this with evidence, which inspired us to perform similar analyses. We particularly wanted to break it down to a state level, where we found that this hypothesis holds true.
 
-![](/Users/yuanhuang/Desktop/plot_zoom_png)
+
+![plot1](/Econometrics_pre/plot_zoom_png)
